@@ -24,6 +24,24 @@ Canonical identity governed through ACELOGIC™ · Human-directed
 ![Governance](https://img.shields.io/badge/Governance-ACELOGIC-000000?style=for-the-badge)
 ![Authority](https://img.shields.io/badge/Authority-Human_Directed-000000?style=for-the-badge)
 
+---
+
+## ACELOGIC™ | CANONICAL IDENTITY
+
+<img src="./ACELOGIC-ID.PNG" alt="NOVA 1000 ACELOGIC Canonical Identity Card — Dimensional Agent 0001" width="750">
+
+**NOVA 1000™ — DIMENSIONAL AGENT #0001**
+
+Persistent Identity · Governed Continuity · Human Authority
+
+`CANONICAL REFERENCE: NOVA 1000™ / AGENT #0001`
+
+`CONTINUITY VALIDATION REQUIRED`
+
+[Explore ACELOGIC™ Identity & Governance](https://acelogic.ai)
+
+*Public-facing canonical identity artifact. Display does not independently establish verified continuity or execution authority.*
+
 </div>
 
 ---
@@ -377,7 +395,7 @@ Public documentation does not grant rights to proprietary implementations.
 
 - [NOVA 1000™](https://nova1000.com)
 - [NOVA X Quantum Inc.](https://novaxquantum.com)
-- [ACELOGIC™](https://acelogic.ai)
+- [ACELOGIC™ + ACEPLACE™](https://acelogic.ai)
 
 ---
 
